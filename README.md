@@ -1,16 +1,20 @@
-## Hi there 👋
+🎓 Electronics and Communication Engineering Student
 
-<!--
-**pavani-0129/pavani-0129** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- Interested in Embedded Systems and Electronics.
+- Learning C programming and Embedded C.
+- Exploring Digital Electronics and VLSI design.
+- Building my technical knowledge step by step.
 
-Here are some ideas to get you started:
+## Academic Project
+**RAM and ROM on LCD**
+- VLSI/FPGA-based academic project.
+- Focused on memory concepts and LCD interfacing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- C Programming
+- Embedded Systems
+- ECE Core Concepts
+
+## Connect With Me
+- LinkedIn: Add your LinkedIn profile link here

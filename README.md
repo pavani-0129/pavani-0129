@@ -11,8 +11,8 @@
 ## Technical Skills
 
 ### Programming
-- C Programming – Learning
 - Java – Learning
+- C Programming – Learning
 - Python – Beginner
 
 ### Software & Computer Science
